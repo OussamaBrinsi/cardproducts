@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3-Card Product Gallery</title>
+    <meta name="description" content="A 3-card product gallery with hover effects, theme toggle, and fade-in animations." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#gallery">Skip to content</a>
+
+    <header class="site-header container">
+      <h1 class="site-title">3-Card Product Gallery</h1>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+        <span class="icon" aria-hidden="true">
+          <!-- Sun -->
+          <svg class="sun" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zm10.48 0l1.8-1.79 1.41 1.41-1.79 1.8-1.42-1.42zM12 2h0a1 1 0 011 1v2a1 1 0 11-2 0V3a1 1 0 011-1zm0 17a5 5 0 100-10 5 5 0 000 10zm8-6h2a1 1 0 110 2h-2a1 1 0 110-2zM2 13h2a1 1 0 110 2H2a1 1 0 110-2zm15.24 6.16l1.8 1.79 1.41-1.41-1.79-1.8-1.42 1.42zM4.24 19.16l-1.8 1.79 1.41 1.41 1.79-1.8-1.4-1.4zM12 19a1 1 0 011 1v2a1 1 0 11-2 0v-2a1 1 0 011-1z"/>
+          </svg>
+          <!-- Moon -->
+          <svg class="moon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z"/>
+          </svg>
+        </span>
+        <span class="label">Light</span>
+      </button>
+    </header>
+
+    <main class="container">
+      <section id="gallery" class="gallery" aria-label="Product Gallery">
+        <!-- Card 1: Laptop -->
+        <article class="card fade-in" data-stagger="0" tabindex="0">
+          <div class="image">
+            <img
+              src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop"
+              alt="Slim aluminum laptop on a desk with code on screen"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="content">
+            <h2 class="title">Nebula Laptop Pro</h2>
+            <p class="desc">13&quot; IPS display, next‑gen chip, 16GB RAM, 512GB NVMe SSD. Lightweight, all‑day battery.</p>
+            <div class="meta">
+              <span class="price">$1,299</span>
+              <button class="btn" type="button">View details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Smartphone -->
+        <article class="card fade-in" data-stagger="1" tabindex="0">
+          <div class="image">
+            <img
+              src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop"
+              alt="Modern smartphone with a vibrant display"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="content">
+            <h2 class="title">Nexus Phone X</h2>
+            <p class="desc">6.7&quot; OLED 120Hz, triple camera system, fast charging, all‑day battery life.</p>
+            <div class="meta">
+              <span class="price">$999</span>
+              <button class="btn" type="button">View details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Drone -->
+        <article class="card fade-in" data-stagger="2" tabindex="0">
+          <div class="image">
+            <img
+              src="https://img.gkbcdn.com/s3/p/2022-04-14/ZLL-SG906-MAX2-4K-GPS-Drone-3-Axis-Gimbal-One-Battery-499597-0.jpg"
+              alt="Quadcopter drone product photo on white background"
+              loading="lazy"
+              decoding="async"
+              onerror="this.onerror=null; this.src='https://via.placeholder.com/800x500?text=Drone+Image';"
+            />
+          </div>
+          <div class="content">
+            <h2 class="title">AeroDrone S2</h2>
+            <p class="desc">4K/60 video, 3‑axis gimbal, 10km range, advanced obstacle avoidance.</p>
+            <div class="meta">
+              <span class="price">$699</span>
+              <button class="btn" type="button">View details</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>Built with HTML, CSS, and JS. Hover a card, toggle theme, and scroll to reveal animations.</p>
+      <p class="update-info">Last updated: 2025-10-21</p>
+    </footer>
+
+    <!-- Screen-reader announcements -->
+    <div id="srAnnouncer" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
